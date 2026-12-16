@@ -12,8 +12,9 @@ from fontTools.pens.svgPathPen import SVGPathPen
 NAME = "Amaan Sheikh"
 SUBTITLE = "I build software and AI agents that do real work for real people (hopefully)"
 ABOUT = (
-    "Hey, I'm Amaan! I'm currently a senior at the University at Buffalo, "
-    "and I happen to build AI agents and other cool stuff, sometimes... When I'm not coding, "
+    "Hey, I'm Amaan! I'm a senior at the University at Buffalo, "
+    "and lately I've been deep in building AI agents, plus whatever side project "
+    "I can't stop thinking about. When I'm not coding, "
     "I'm usually side questing, whether that's playing volleyball, finding "
     "new food spots, watching or making fun films with friends, or trying to "
     "find places I can travel to with money I don't have."
